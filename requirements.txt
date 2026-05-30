@@ -1,0 +1,5 @@
+# Python Version: 3.9+
+numpy>=1.21.0
+opencv-python==4.5.5.64
+scikit-learn>=1.0.0
+matplotlib>=3.5.0
